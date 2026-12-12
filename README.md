@@ -119,6 +119,43 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Versapay Agentic Access](https://apis.io/agentic-access/versapay/versapay-agentic-access/)
 
+#### JSON Schema (60)
+
+The data models the API reads and writes.
+
+- [Agreement](https://apis.io/schemas/versapay/versapay-agreement/)
+- [ApplePayMerchantValidationRequest](https://apis.io/schemas/versapay/versapay-apple-pay-merchant-validation-request/)
+- [ApplePayMerchantValidationResponse](https://apis.io/schemas/versapay/versapay-apple-pay-merchant-validation-response/)
+- [Application](https://apis.io/schemas/versapay/versapay-application/)
+- [ApplicationCreatedResponse](https://apis.io/schemas/versapay/versapay-application-created-response/)
+- [ApplicationParameters](https://apis.io/schemas/versapay/versapay-application-parameters/)
+- [ApplicationStatusResponse](https://apis.io/schemas/versapay/versapay-application-status-response/)
+- [AutopayCreated](https://apis.io/schemas/versapay/versapay-autopay-created/)
+- [AutopayResponse](https://apis.io/schemas/versapay/versapay-autopay-response/)
+- [BankAccount](https://apis.io/schemas/versapay/versapay-bank-account/)
+- [BankAccountTokenUpdate](https://apis.io/schemas/versapay/versapay-bank-account-token-update/)
+- [BIN](https://apis.io/schemas/versapay/versapay-bin/)
+- [BulkReminderResponse](https://apis.io/schemas/versapay/versapay-bulk-reminder-response/)
+- [Comment](https://apis.io/schemas/versapay/versapay-comment/)
+- [CreditCardTokenUpdate](https://apis.io/schemas/versapay/versapay-credit-card-token-update/)
+- [Customer](https://apis.io/schemas/versapay/versapay-customer/)
+- [CustomerResponse](https://apis.io/schemas/versapay/versapay-customer-response/)
+- [CustomersResponse](https://apis.io/schemas/versapay/versapay-customers-response/)
+- [Dispute](https://apis.io/schemas/versapay/versapay-dispute/)
+- [FileImport](https://apis.io/schemas/versapay/versapay-file-import/)
+- [FundSource](https://apis.io/schemas/versapay/versapay-fund-source/)
+- [GiftCardReadRequest](https://apis.io/schemas/versapay/versapay-gift-card-read-request/)
+- [GiftCardReadResponse](https://apis.io/schemas/versapay/versapay-gift-card-read-response/)
+- [GiftCardRequest](https://apis.io/schemas/versapay/versapay-gift-card-request/)
+- [GiftCardResponse](https://apis.io/schemas/versapay/versapay-gift-card-response/)
+- …and 35 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Versapay Context](https://apis.io/jsonld/versapay/versapay-context/)
+
 #### Collections (2)
 
 Postman and Open Collection request collections.
@@ -126,12 +163,33 @@ Postman and Open Collection request collections.
 - [Versapay API Reference](https://apis.io/collections/versapay/open-versapay-api-reference/)
 - [Versapay Ecommerce API](https://apis.io/collections/versapay/open-versapay-ecommerce-api/)
 
-#### Overlays (2)
+#### Overlays (17)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
+- [Versapay Agreements Api Certification Overlay](https://apis.io/overlays/versapay/versapay-agreements-api-certification-overlay/)
 - [Versapay Api Reference Overlay](https://apis.io/overlays/versapay/versapay-api-reference-overlay/)
+- [Versapay Authentication Api Certification Overlay](https://apis.io/overlays/versapay/versapay-authentication-api-certification-overlay/)
+- [Versapay Autopay Api Certification Overlay](https://apis.io/overlays/versapay/versapay-autopay-api-certification-overlay/)
+- [Versapay Collaboration Api Certification Overlay](https://apis.io/overlays/versapay/versapay-collaboration-api-certification-overlay/)
+- [Versapay Customers Api Certification Overlay](https://apis.io/overlays/versapay/versapay-customers-api-certification-overlay/)
 - [Versapay Ecommerce Api Overlay](https://apis.io/overlays/versapay/versapay-ecommerce-api-overlay/)
+- [Versapay File Imports Api Certification Overlay](https://apis.io/overlays/versapay/versapay-file-imports-api-certification-overlay/)
+- [Versapay Fund Sources Api Certification Overlay](https://apis.io/overlays/versapay/versapay-fund-sources-api-certification-overlay/)
+- [Versapay Invoices Api Certification Overlay](https://apis.io/overlays/versapay/versapay-invoices-api-certification-overlay/)
+- [Versapay Invoicing Payments Api Certification Overlay](https://apis.io/overlays/versapay/versapay-invoicing-payments-api-certification-overlay/)
+- [Versapay Onboarding Api Certification Overlay](https://apis.io/overlays/versapay/versapay-onboarding-api-certification-overlay/)
+- [Versapay Orders Api Certification Overlay](https://apis.io/overlays/versapay/versapay-orders-api-certification-overlay/)
+- [Versapay Reference Data Api Certification Overlay](https://apis.io/overlays/versapay/versapay-reference-data-api-certification-overlay/)
+- [Versapay Settlement Reporting Api Certification Overlay](https://apis.io/overlays/versapay/versapay-settlement-reporting-api-certification-overlay/)
+- [Versapay Transactions Api Certification Overlay](https://apis.io/overlays/versapay/versapay-transactions-api-certification-overlay/)
+- [Versapay Wallets Api Certification Overlay](https://apis.io/overlays/versapay/versapay-wallets-api-certification-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Versapay API Rules](https://apis.io/rules/versapay/versapay-rules/)
 
 #### Security (2)
 
@@ -154,27 +212,29 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Documentation](https://developers.versapay.com/)
 - [API reference](https://developers.versapay.com/)
 - [Sign up](https://secure.versapay.com/account)
+- [Support](https://help.versapay.com/en/)
 - [Blog](https://versapay.com/blog)
 - [Security](https://versapay.com/security)
 - [Compliance](https://versapay.com/security)
+- [Trust centre](https://trust.versapay.com/)
 - [Terms of service](https://versapay.com/terms)
 - [Privacy policy](https://versapay.com/legal/privacy-policy)
 - [Status](https://status.versapay.com)
 
 ## API Evangelist rating
 
-**Kin Score 53.6** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 56.2** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 73.2 |
-| Contract quality | 54.4 |
-| Contract governance | 18.2 |
-| Operational transparency | 42.1 |
+| Contract quality | 55.2 |
+| Contract governance | 31.8 |
+| Operational transparency | 38.1 |
 | Developer ergonomics | 49.4 |
-| Access clarity | 42.1 |
+| Access clarity | 48.9 |
 
-**Agent readiness 44.7** — agent-ready (gated down from agent-native)
+**Agent readiness 51.1** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -187,18 +247,23 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | verified |
 | OpenAPI Examples | verified |
 | Rate Limit Signal | — |
-| Event Surface Described | yes |
+| Event Surface Described | verified |
 | Agent Skills | derived (partial credit) |
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | served (partial credit) |
-| Protected Resource Metadata | — |
-| Dynamic Client Registration | — |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
 | Agentic Commerce | — |
 | Pagination Ratio | partial |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 42.9** — Payments
 
